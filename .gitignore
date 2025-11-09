@@ -1,0 +1,55 @@
+# ======================================
+# Rust / Cargo ignores
+# ======================================
+# Build output
+/target/
+
+# Cargo package backups
+**/*.rs.bk
+
+# Build artifacts
+*.rlib
+*.rmeta
+*.d
+
+# Cargo lock files for libraries (optional)
+# Uncomment if this is a library, not an app
+# Cargo.lock
+
+# ======================================
+# Environment / config files
+# ======================================
+.env
+.env.*
+*.env
+
+# ======================================
+# IDE / Editor specific
+# ======================================
+# VSCode
+.vscode/
+.history/
+*.code-workspace
+
+# JetBrains / CLion
+.idea/
+
+# ======================================
+# OS-generated files
+# ======================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ======================================
+# Miscellaneous
+# ======================================
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+
+# Node / Frontend (if combined project)
+node_modules/
+dist/
+build/
